@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>Nature's Platter</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body class="overflow-x-hidden">
+
+    <!-- ================= HEADER ================= -->
+    <header>
+
+      <!-- Mobile Header -->
+      <div
+        class="flex md:hidden items-center justify-between
+        px-5 py-4 border-b border-[#179800]"
+      >
+        <!-- Mobile Logo -->
+        <div class="w-[90px]">
+          <img
+            src="assets/p logo.png"
+            alt="Nature's Platter"
+            class="w-full h-auto"
+          />
+        </div>
+
+        <!-- Menu Icon -->
+        <button
+          type="button"
+          class="text-xl text-gray-700"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+
+      <!-- Desktop / Tablet Header -->
+      <nav
+        class="hidden md:grid
+        grid-cols-[150px_1fr_auto]
+        items-center
+        max-w-[1280px]
+        mx-auto
+        px-5
+        lg:px-8
+        py-5
+      "
+
+      >
+
+        <!-- Logo -->
+        <div class="w-[120px] lg:w-[130px]">
+          <img
+            src="assets/nav-logo.png"
+            alt="Nature's Platter"
+            class="w-full h-auto"
+          />
+        </div>
+
+
+        <!-- Navigation -->
+        <ul
+          class="flex
+          items-center
+          justify-center
+          gap-5
+          lg:gap-8
+          text-sm
+          lg:text-base
+          font-medium
+          text-gray-700"
+        >
+          <li>
+            <a
+              href="#product"
+              class="hover:text-[#179800] transition"
+            >
+              Product
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#services"
+              class="hover:text-[#179800] transition"
+            >
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#contact"
+              class="hover:text-[#179800] transition"
+            >
+              Contact us
+            </a>
+          </li>
+        </ul>
+
+
+        <!-- Right Side -->
+        <div
+          class="flex
+          items-center
+          justify-end
+          gap-3
+          lg:gap-5"
+        >
+
+          <!-- Search -->
+          <button
+            type="button"
+            class="text-lg text-gray-700
+            hover:text-[#179800] transition"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+
+          <!-- Cart -->
+          <button
+            type="button"
+            class="text-lg text-gray-700
+            hover:text-[#179800] transition"
+          >
+            <i class="fa-solid fa-cart-plus"></i>
+          </button>
+
+
+          <!-- Login -->
+          <button
+            type="button"
+            class="border-2
+            border-[#189602]
+            py-1.5
+            px-4
+            lg:px-6
+            rounded-md
+            font-semibold
+            text-sm
+            lg:text-base
+            hover:bg-[#189602]
+            hover:text-white
+            transition"
+          >
+            Login
+          </button>
+
+
+          <!-- Register -->
+          <button
+            type="button"
+            class="bg-[#189602]
+            text-white
+            py-1.5
+            px-5
+            lg:px-7
+            rounded-md
+            font-semibold
+            text-sm
+            lg:text-base
+            hover:bg-green-700
+            transition"
+          >
+            Register
+          </button>
+
+        </div>
+
+      </nav>
+    </header>
+
+
+
+    <!-- ================= MAIN ================= -->
+    <main>
+
+      <!-- ================= HERO ================= -->
+      <section
+        class="px-5
+        pt-8
+        pb-10
+        sm:pt-10
+        sm:pb-12
+        md:pt-14
+        md:pb-16
+        lg:pt-16
+        lg:pb-20
+        text-center"
+      >
+
+        <!-- Hero Content -->
+        <div
+          class="w-full
+          max-w-[900px]
+          mx-auto"
+        >
+
+          <!-- Heading -->
+          <h1
+            class="text-[28px]
+            leading-[1.2]
+            sm:text-4xl
+            md:text-5xl
+            lg:text-6xl
+            font-semibold
+            text-gray-900"
+          >
+            Freshness You Can
+            <br />
+            Count On, Prices You’ll Love!
+          </h1>
+
+
+          <!-- Description -->
+          <p
+            class="mt-4
+            sm:mt-5
+            md:mt-6
+            max-w-[700px]
+            mx-auto
+            text-sm
+            sm:text-base
+            md:text-lg
+            leading-6
+            sm:leading-7
+            text-gray-600"
+          >
+            Shop your daily essentials at unbeatable prices.
+            From fresh produce to pantry staples, we’ve got you
+            covered every day!
+          </p>
+
+        </div>
+
+
+        <!-- Hero Image -->
+        <div
+          class="mt-8
+          sm:mt-10
+          md:mt-12
+          flex
+          justify-center"
+        >
+          <img
+            src="assets/Hero Section 1.png"
+            alt="Fresh vegetables"
+            class="w-full
+            max-w-[340px]
+            sm:max-w-[480px]
+            md:max-w-[650px]
+            lg:max-w-[800px]
+            h-auto"
+          />
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer></footer>
+
+  </body>
+</html>

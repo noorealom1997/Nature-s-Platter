@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font-awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div
+        class="block md:hidden flex items-center justify-between p-5 border-2 border-[#179800]"
+      >
+        <div class="block md:hidden">
+          <img src="assets/p logo.png" alt="" />
+        </div>
+        <span class="block md:hidden"><i class="fa-solid fa-bars"></i></span>
+      </div>
+
+      <nav
+        class="container mx-auto pt-4 grid grid-cols-3 items-center justify-center"
+      >
+        <div
+          class="w-[120px] h-auto items-center justify-center hidden md:block"
+        >
+          <img src="assets/nav-logo.png" alt="" />
+        </div>
+        <ul
+          class="md:flex md:gap-6 md:items-center md:justify-center hidden md:visible"
+        >
+          <li><a href="Product">Product</a></li>
+          <li><a href="Services">Services</a></li>
+          <li><a href="Contact us">Contact us</a></li>
+        </ul>
+        <div
+          class="md:flex md:gap-6 md:items-center md:justify-center hidden md:block"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-cart-plus"></i>
+          <button
+            class="border-2 border-[#189602] py-[5px] px-[25px] font-semibold rounded-md items-center justify-center"
+          >
+            Login
+          </button>
+          <button
+            class="bg-[#189602] py-[5px] px-[35px] font-semibold rounded-md text-white text-[20px] items-center justify-center"
+          >
+            Register
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- hero section -->
+      <section class="py-8 text-center justify-items-center bg-gradient-to-b from-[#FFFFFE] to-[#EFEBE4]">
+        <div class="py-6 mx-w[340px] md:mx-w[40%] mx-auto">
+          <h2 class="text-5xl font-semibold mb-6">Freshness <span class="text-[#179800]">You Can</span> <br> <span class="text-[#179800]">Count</span> On, Prices You’ll Love!</h2>
+       <p>Shop your daily essentials at unbeatable prices. From fresh produce
+            to pantry <br> staples, we’ve got you covered every day!</p>
+        </div>
+       <img src="assets/Hero Section 1.png" alt="" class="max-w-[480px] md:max-w-[800px] mx-auto">
+      </section>
+      <!-- Services -->
+       <section class="container mx-auto my-30">
+        <h2 class="text-3xl font-semibold text-[#179800]">Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 ">
+          <!-- card 1 -->
+        <div class="rounded-[10px] grid mt-10 text-center p-5 bg-[#EFEBE3]">
+          <div class="bg-white rounded-full w-[120px] h-[120px]  mx-auto items-center justify-center  flex"><img src="assets/service.png" alt="" class=" "></div>
+          <h3 class="text-2xl font-semibold my-4">24/7 Services </h3>
+          <p>Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit, sed do <br> eiusmod tempor incididunt</p>
+        </div>
+          <!-- card 1 -->
+        <div class="rounded-[10px] grid mt-10 text-center p-5 bg-[#EFEBE3]">
+          <div class="bg-white rounded-full w-[120px] h-[120px]  mx-auto items-center justify-center  flex"><img src="assets/service.png" alt="" class=" "></div>
+          <h3 class="text-2xl font-semibold my-4">24/7 Services </h3>
+          <p>Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit, sed do <br> eiusmod tempor incididunt</p>
+        </div>
+          <!-- card 1 -->
+        <div class="rounded-[10px] grid mt-10 text-center p-5 bg-[#EFEBE3]">
+          <div class="bg-white rounded-full w-[120px] h-[120px]  mx-auto items-center justify-center  flex"><img src="assets/service.png" alt="" class=" "></div>
+          <h3 class="text-2xl font-semibold my-4">24/7 Services </h3>
+          <p>Lorem ipsum dolor sit amet, <br> consectetur adipiscing elit, sed do <br> eiusmod tempor incididunt</p>
+        </div>
+        
+        </div>
+       </section>
+       <!-- Popular Products -->
+       <section class=" bg-[#EFEBE3] ">
+        
+        <div class="container mx-auto md:py-30 py-5">
+          <h2 class="py-7 text-3xl font-semibold text-[#179800]">Popular Products</h2>
+          <div class=" md:flex gap-5">
+            <!-- img -->
+          <div class="md:w-[30%] bg-gradient-to-br from-[#53DB3A] to-[#E5F9E1] p-8">
+            <div class="">
+               <h3 class="text-2xl font-semibold text-white ">30% off</h3>
+            <p class="my-3">Discover a world of treats, toys, and essentials handpicked for </p>
+            <button class="text-[14px] text-black bg-white  py-2 px-7 rounded-[5px] mt-3">Buy Now</button>
+            </div>
+           <div class="-mb-[90px]">
+            <img src="assets/popular.png" alt="" class="ml-[130px]  w-[215px] h-auto ">
+           </div>
+            
+          </div>
+          <!-- small card -->
+          <div class="md:w-[70%] grid grid-cols-2 md:grid-cols-3 gap-4">
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+            <!-- card 1 -->
+            <div class="flex bg-white p-4 gap-3">
+              <img src="assets/onion.png" alt="">
+              <div class="grid grid-cols-1">
+                <h5><span><i class="fa-solid fa-star text-amber-400"></i></span> 4.5</h5>
+              <p class="text-[16px] font-semibold">Onion 1 KG</p>
+              <p class="text-[12px]">$39.99</p>
+              </div>
+            </div>
+           
+          </div>
+          </div>
+        </div>
+       </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
